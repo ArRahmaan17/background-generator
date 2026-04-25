@@ -1,4 +1,4 @@
-# Background Generator (Svelte)
+# Background Generator
 A simple background generator built with Svelte, inspired by the elegant gradients from Gradients.io. This project focuses on creating visually appealing backgrounds using HSL color manipulation and providing a user-friendly interface for generating and exporting CSS gradients.
 ## Features (MVP)
 
